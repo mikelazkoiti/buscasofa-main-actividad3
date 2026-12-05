@@ -7,3 +7,101 @@
   border-radius: 8px;
   box-shadow: 0 2px 12px rgba(37, 69, 71, 0.12);
 }
+
+.carousel-section {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 520px;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.35s ease-in-out;
+}
+
+.carousel-item {
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.member-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--primary, #254547);
+}
+
+.member-name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.member-description {
+  margin: 0;
+  max-width: 380px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.carousel-btn {
+  background: var(--primary, #254547);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.carousel-btn:hover {
+  opacity: 0.85;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: rgba(37, 69, 71, 0.3);
+  cursor: pointer;
+}
+
+.carousel-dot.active {
+  background: var(--primary, #254547);
+}
