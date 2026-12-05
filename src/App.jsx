@@ -77,6 +77,7 @@ function App() {
           <Route path="/mapa" element={<FuelMap stations={stations} />} />
           <Route path="/lista" element={<FuelTable stations={stations} />} />
           <Route path="/station/:id" element={<StationDetail stations={stations} user={user} />} />
+          <Route path="*" element={<div>No hemos encontrado la página que buscas</div>} />
         </Routes>
       )}
       <Footer />
